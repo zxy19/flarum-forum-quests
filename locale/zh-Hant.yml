@@ -1,0 +1,59 @@
+xypp-forum-quests:
+  forum:
+    reward_not_found: 未找到獎勵{reward}
+    condition_not_found: 未找到條件{condition}
+    notification:
+      quest_done: "你剛剛完成了任務 {name}!"
+      quest_done_label: 任務完成
+    quest:
+      quest: "任務"
+      load_more: "載入更多"
+      done: "[已完成]"
+    re_available:
+      none: "一次性"
+      day: "每 {value} 天重置"
+      hour: "在完成後 {value} 小時後重置"
+    condition_view:
+      button: "查看條件值"
+      title: "條件查看"
+      name: "名稱"
+      value: "值"
+      span: "區間值"
+      set_span: "設置區間"
+    quest_done:
+      all: "全部"
+      "true": "已完成"
+      "false": "未完成"
+  admin:
+    settings: "設置"
+    timezone: "時區"
+    allow_update: "允許用戶手動更新"
+    data: "資料"
+    table:
+      id: "#"
+      name: "名字"
+      description: "描述"
+      operation: "操作"
+      load_more: "載入更多"
+      remove_confirm: "你確定要刪除這個任務嗎？"
+      create: "創建"
+    create-modal:
+      title: "創建任務"
+      edit: "編輯任務"
+      name: "名字"
+      description: "描述"
+      icon: "圖標"
+      hidden: "隱藏"
+      condition: "條件"
+      reward: "獎勵"
+      button: "創建"
+      button-edit: "編輯"
+      new_item: "新項"
+      re_available: "重置"
+    re_available:
+      none: "一次性"
+      day: "X天"
+      hour: "X小時後"
+  api:
+    no_manual_update: "無需手動更新"
+    manual_condition_cannot_hidden: "需要手動更新的條件不能用於隱藏任務:{condition}"
